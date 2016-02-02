@@ -32,3 +32,7 @@ Andy is the only member of our group that is not a returner from our previous gr
 
 * Download Unity and get some hands-on experience
 
+## Concluding Notes
+
+Though this is by no means necessary, Watson found a very extensive tutorial on how to create a 2-D game in Unity, and it would undoubtedly help accelerate our development if we watched some of the tutorial videos. The tutorial series can be found [here](https://unity3d.com/learn/tutorials/projects/2d-roguelike-tutorial).
+
