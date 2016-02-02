@@ -1,0 +1,34 @@
+## Preface
+
+While I doubt this will serve as a good formal documentation of our group's individual progress on project work throughout the semester, I feel that it would be demonstrably useful to provide a semi-organized list of tasks that we are to do.
+
+## February 02-08
+
+### Watson
+
+Watson has the most experience amongst our group in Unity, so much of his initial work in the project will be fairly light. However, since he is the project leader, he has to make sure our group clearly understands his vision before we begin development.
+
+* Establish clear plan for initial project goals in preparation for first project check-in
+* Research procedural generation in preparation for project development
+
+### Colin
+
+Colin has plenty computer science experience under his belt, which would ostensibly provide him with more tools during the development phase. However, we will need someone to create sprites and other visual assets for our games, and Colin could fill both of these roles excellently.
+
+* Brainstorm ideas for artistic direction before creating visual assets
+* Brush up on C#?
+
+### Kevin
+
+I am comfortable doing documentation (but not exclusively), and, considering this semester's emphasis on project testing, I should research software engineering testing procedures.
+
+* Research black box/white box testing ahead of time
+* Continue creating documentation
+* Brush up on C#?
+
+### Andy
+
+Andy is the only member of our group that is not a returner from our previous group in CSCI 150, and as such, he has not used Unity before. Therefore, all he has to do is read about/have some hands-on experience with Unity.
+
+* Download Unity and get some hands-on experience
+
