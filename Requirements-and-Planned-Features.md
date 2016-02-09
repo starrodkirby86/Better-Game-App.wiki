@@ -8,6 +8,7 @@ Please bear in mind that this list is very much **tentative**, and as such, it w
 * Gradually increasing difficulty based on random generation
 * Finite amount of levels to play
 * "Survival" mode wherein there is potentially an infinite amount of game play until player runs out of game resources
+* Visual assets and materials that are created in-house
 
 ## Requirements
 
