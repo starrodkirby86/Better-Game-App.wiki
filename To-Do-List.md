@@ -2,7 +2,7 @@
 
 While I doubt this will serve as a good formal documentation of our group's individual progress on project work throughout the semester, I feel that it would be demonstrably useful to provide a semi-organized list of tasks that we are to do.
 
-## February 02-08
+## February 02-15
 
 ### Watson
 
