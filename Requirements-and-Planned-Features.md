@@ -2,7 +2,7 @@
 
 Please bear in mind that this list is very much **tentative**, and as such, it would be unwise to assume that all of these ideas will be realized in production.
 
-* Two-dimensional visual style
+* Two-dimensional, top-down (bird's eye perspective) visual style
 * Turn-based game play elements
 * Randomly procedurally generated game elements, including game play terrain, enemy battle statistics, player equipment
 * Gradually increasing difficulty based on random generation
