@@ -55,3 +55,23 @@ Kevin will be researching and implementing the randomly generated enemy and equi
 ### Andy
 
 Andy will be researching and implementing the procedural generation of playable terrain.
+
+## February 16-22
+
+In preparation for the first check-in with Dr. Liu, it would be ideal to focus our efforts this week on creating a demonstrable prototype of our basic ideas. Our best choice would probably be to create a functional prototype of a Unity program that can procedurally generate a random game map. Colin has already shown his visual assets, so we could probably just present those as the cherry-on-top during the check-in.
+
+### Watson
+
+Watson will probably create the initial Unity program and push it to the Github. There are also talks about us working on our project at the Hacktech Caltech event on Feb 26-28, so he would have to talk to his Hacktech team members about that idea.
+
+### Colin
+
+Colin will continue working on creating interesting ideas for visual assets that we could use in the game.
+
+### Kevin
+
+Like Watson, Kevin will have to talk to his Caltech Hacktech team members about possibly breaking off and working with Watson on the project during the Hacktech event.
+
+### Andy
+
+Andy will continue reading articles and other resources on procedural generation, and perhaps, he could introduce some base classes to the Unity program.
