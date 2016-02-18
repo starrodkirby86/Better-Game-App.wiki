@@ -70,8 +70,8 @@ Colin will continue working on creating interesting ideas for visual assets that
 
 ### Kevin
 
-Like Watson, Kevin will have to talk to his Caltech Hacktech team members about possibly breaking off and working with Watson on the project during the Hacktech event.
+Like Watson, Kevin will have to talk to his Caltech Hacktech team members about possibly breaking off and working with Watson on the project during the Hacktech event. Kevin will also read about how to implement randomized game elements.
 
 ### Andy
 
-Andy will continue reading articles and other resources on procedural generation, and perhaps, he could introduce some base classes to the Unity program.
+Andy will continue reading articles and other resources pertaining to procedural generation, and perhaps, he could introduce some base classes to the Unity program.
