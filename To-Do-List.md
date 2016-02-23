@@ -75,3 +75,9 @@ Like Watson, Kevin will have to talk to his Caltech Hacktech team members about 
 ### Andy
 
 Andy will continue reading articles and other resources pertaining to procedural generation, and perhaps, he could introduce some base classes to the Unity program.
+
+## Feb 23-29
+
+Coincidentally, Watson and I (Kevin) will be attending the Caltech Hacktech event from February 26-28, and we are heavily considering working on our CSCI 152 project as a duo to prepare for the first check-in. The event consists of 36 uninterrupted hours of coding, so if we work diligently, we can get a huge head-start on our CSCI 152 project.
+
+Otherwise, everything from the previous week is still in effect; Colin will work on visual assets, and Andy will continue researching procedural generation.
