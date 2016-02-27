@@ -1,0 +1,28 @@
+# Introduction
+One of the most important concepts of procedural level generation in a roguelike styled game is, obviously, the rooms themselves. There are many kinds of generation methods that are possible when building a room, and so this page explains the organization process planned for room generation throughout the game. Strong room generation can help determine the game flow, mechanics, and general playstyle of a game session, and as developers we must strive to achieve that experience.
+
+# Corridors
+Because the game is mainly hosted on a school setting, our randomization for room generation can behave like that of a school. An indoors school is often a wide set of floors containing classrooms connected by hallway corridors. Using this as a base-line, we can incorporate that for our game project as well.
+
+## Corridors
+Simulating school hallways, the random structure for this kind of map is only intended as a vessel for player movement between rooms. While there can be obstacles in the way against the player, the real chaos doesn't begin until the player enters a room. In this kind of situation, the corridors generate with these goals in mind:
+* Generate a linear or elongated route passage that travels through most of the map on an x-y scale. A diagonal path, for example, would fulfill this condition easily.
+* Some cells in this route will be assigned an entry point to reach a room. The doors follow a set of rules as well, where no two doors can be adjacent to each other by a set number of spaces, or how many rooms are needed for this particular hallway floor.
+
+When a room has been assigned to a corridor, a generation rule is given to it. The following section will explain about rooms specifically.
+
+## Rooms
+Rooms are the most important portion of the game. A room acts like a traditional roguelike chamber or level, but the way it may generate its randomness may be controlled. A room must first be given generation rules before it begins creating the content inside it. Generation rules can differ greatly based on the intention of what the room should be. The following points are examples of generation rules for a room:
+* Generate a typical dungeon room connected to a series of additional challenge rooms. These passages simply challenge the player with enemies, the occasional minor item upgrade, or things like that.
+* Generate a treasure room. Such a bonus can be a different spellbook the player can use, or equipment that the player can equip to improve their survivability.
+* Generate a trap room. Good luck! For instance, more enemies could be created here to cause some chaos.
+* Generate an exit room. These rooms contain passages to reach the next floor of the hallway corridor, allowing the player to progress through the game.
+
+When generating a room, there are two types of layering to keep in mind: the background and the sprites.
+* Generation of the background can vary greatly. Should the room be generated like a maze-corridor (i.e. a hallway?)? Should there be more linear and square-based walls, like a manmade structure? Should it be more natural like a cavelike setting?
+* Generation of the sprites focus more on the difficulty of the room. How many enemies do we want? Do we want rewards?
+
+# Putting It Together
+When a level is made, we begin with the generation of the hallway. Based on the current game progression, certain quotas or rules must be met when generating the hallway. Every hallway has a required set of starting rooms that need to be generated -- at minimum, one of those starting rooms must lead to an exit eventually. After that, the amount of treasure, trap, or difficult rooms varies depending on game progression and difficulty factors.
+
+# Creating Rooms
