@@ -81,3 +81,27 @@ Andy will continue reading articles and other resources pertaining to procedural
 Coincidentally, Watson and I (Kevin) will be attending the Caltech Hacktech event from February 26-28, and we are heavily considering working on our CSCI 152 project as a duo to prepare for the first check-in. The event consists of 36 uninterrupted hours of coding, so if we work diligently, we can get a huge head-start on our CSCI 152 project.
 
 Otherwise, everything from the previous week is still in effect; Colin will work on visual assets, and Andy will continue researching procedural generation.
+
+## Mar 01-07
+
+As mentioned previously, we decided to work on our CSCI 152 project at the Caltech Hacktech event, and our team made substantial progress in our initial implementation. Not only do we have something to show for the project check-up this coming week, we have also established some algorithm implementation ideas that rely on the content taught in CSCI 152.
+
+What we currently have working is a procedural generating algorithm that creates a playable map based on pure randomization. To create a playable map, we drew inspiration from cellular automata principles, and applied that to two different tile sets: one tile that the player can walk on, and one that the player cannot walk on (in other words, walls/boundaries).
+
+For the next week, we are planning in implementing at least one more procedural generation algorithm and using a derived class to modularly apply procedural generation algorithms, creating a playable character with movement controls, and creating more assets.
+
+### Watson
+
+Watson will work on creating a playable character that properly interacts with the playable map.
+
+### Colin
+
+Colin will be creating more visual assets for the project (noticing a pattern?).
+
+### Kevin
+
+Kevin will be helping Watson implement the playable character into the game environment.
+
+### Andy
+
+Andy will be implementing a second procedural generation algorithm that can be applied to a base procedural generation class.
