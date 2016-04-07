@@ -105,3 +105,25 @@ Kevin will be helping Watson implement the playable character into the game envi
 ### Andy
 
 Andy will be implementing a second procedural generation algorithm that can be applied to a base procedural generation class.
+
+## Early April
+
+Whew, quite a bit has happened since the previous to-do check-in--namely, we have successfully implemented a working character movement script. The playable character properly interacts with the procedurally generated terrain, and collides with the walls while properly moving on the walkable terrain.
+
+Our next set of goals is essentially refining what we currently have working, adding a few new features, and beginning the formal testing and documentation phase.
+
+### Watson
+
+Watson will be working on refactoring our current code to reduce dependencies and increase cohesion. Some of our solutions can be significantly improved for better scalability and readability.
+
+### Colin
+
+Colin will continue working on visual assets for the game. Notably, the character does not have a walking animation, so that could be the first visual implementation for this week.
+
+### Kevin
+
+Kevin will begin researching Unity's testing tools to see how they can be used for formal testing. He will also begin the formal documentation phase (UML tools).
+
+### Andy
+
+Andy will help Watson with refactoring and implementing more features such as better character movement and player actions.
