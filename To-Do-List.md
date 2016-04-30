@@ -127,3 +127,27 @@ Kevin will begin researching Unity's testing tools to see how they can be used f
 ### Andy
 
 Andy will help Watson with refactoring and implementing more features such as better character movement and player actions.
+
+## Late April/Early May
+
+With only a week left until presentation day, and less than twenty days until the hard deadline for any contributions to our project, what our team will be focusing on will be implementing the final touches to our game's functionality, and implementing unit tests. Currently, random environments are properly generated using a variety of generation algorithms that we have implemented by hand, enemies are properly randomly generated and automatically move when given simple instructions, and the player can move around the map.
+
+The few things we have to finish in regards to game functionality are as follows: create an interaction between the player and the enemy, and create the ability to load new levels when a set amount of requirements are satisfied.
+
+Concerning unit testing, Kevin has created a branch where he will be testing various elements of the project. This includes the code itself (white-box) and the objects within Unity that interact with the code base. Unity has testing tools that cover a wide base of possible testing scenarios. More info on this can be found on our Unit Testing page.
+
+### Watson
+
+Watson will do a final sprint to add the previously mentioned game functionality features. This includes the enemy-player behavior and level generation.
+
+### Kevin
+
+Kevin will be working on Unity Unit Testing and cleaning up the documentation.
+
+### Colin
+
+Colin will be working with Watson on the visual side of things; if new visual assets are required, Colin will make awesome stuff from scratch.
+
+### Andy
+
+Andy will be helping Watson finish the final touches to the project in preparation for the presentation.
