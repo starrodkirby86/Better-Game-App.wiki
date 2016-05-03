@@ -32,12 +32,12 @@ Despite our initial discoveries and plans, we found that there is a wide range o
 
 Our tiling algorithm requires dozens of cases to make a consistent, visually appealing terrain for our game. Our visual designer, Colin, created a comprehensive collection of sprites that we were able to use for our game tiles. In order to get the tiles to look consistent, every tile has to analyze the eight tiles that surround it--our algorithm then selects the appropriate sprite to display.
 
-In order to successfully achieve this, our algorithm has to cover a **massive** amount of cases--256 (2^8, since each tile analyzes the eight surrounding spaces and returns a boolean) to be exact. This leaves a ton of potential errors that could result in visual errors in the game's environment.
+In order to successfully achieve this, our algorithm has to cover a **large** amount of cases--256 (2^8, since each tile analyzes the eight surrounding spaces and returns a boolean) to be exact. This leaves a ton of potential errors that could result in visual errors in the game's environment.
 
-Watson cleverly tested for the potential errors (white-box) using **Haskell**. He used list comprehension, and recursively analyzed each case using a set of rules to determine valid/invalid tiling. With less than 15 lines of code, Watson found **10** errors in our tiling algorithm.
+Watson cleverly tested for the potential errors (white-box) using **Haskell**. He used list comprehension, and recursively analyzed each case using a set of rules to determine valid/invalid tiling. With less than 10 lines of code, Watson found **10** errors in our tiling algorithm.
 
 ### C# Tile Generation Testing
 
-Our tile's random generation algorithm does a great job at making varied terrain on each instantiation, but random generation can make it rather tricky to debug any test for any issues in the tile generation. In order to test for visual errors in our tile generation, we created a hard-coded static ruleset that generates the same terrain on each instantiation.
+Our tile's random generation algorithm does a great job at making varied terrain on each instantiation, but random generation can make it rather tricky to debug any test for any issues in the tile generation. In order to test for visual errors in our tile generation, **we created a hard-coded static ruleset that generates a non-random static terrain on each instantiation.**
 
-Having a static environment for testing allowed us to examine any bugs that we can easily reproduce and identify. If we know the input from our code is always the same, we know that the output (including any errors!) will always be the same. This testing procedure allows us to accurately identify any errors in our tile sprite generation. Although the error logs are not verbose, this convenient visualization helped us fix our game's visuals.
+Having a static environment for testing allowed us to examine any bugs that we can easily reproduce and identify. If we know the input from our code is always the same, we know that the output (including any errors!) will always be the same. **This testing procedure allows us to accurately identify any errors in our tile sprite generation.** Although the error logs are not verbose, this convenient visualization helped us fix our game's visuals.
