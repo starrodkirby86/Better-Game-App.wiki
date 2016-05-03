@@ -38,3 +38,6 @@ Watson cleverly tested for the potential errors (white-box) using **Haskell**. H
 
 ### C# Tile Generation Testing
 
+Our tile's random generation algorithm does a great job at making varied terrain on each instantiation, but random generation can make it rather tricky to debug any test for any issues in the tile generation. In order to test for visual errors in our tile generation, we created a hard-coded static ruleset that generates the same terrain on each instantiation.
+
+Having a static environment for testing allowed us to examine any bugs that we can easily reproduce and identify. If we know the input from our code is always the same, we know that the output (including any errors!) will always be the same. This testing procedure allows us to accurately identify any errors in our tile sprite generation. Although the error logs are not verbose, this convenient visualization helped us fix our game's visuals.
