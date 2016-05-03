@@ -140,14 +140,13 @@ Concerning unit testing, Kevin has created a branch where he will be testing var
 
 Watson will do a final sprint to add the previously mentioned game functionality features. This includes the enemy-player behavior and level generation.
 
-### Kevin
-
-Kevin will be working on Unity Unit Testing and cleaning up the documentation.
-
 ### Colin
 
 Colin will be working with Watson on the visual side of things; if new visual assets are required, Colin will make awesome stuff from scratch.
 
+### Kevin
+
+Kevin will be working on Unity Unit Testing and cleaning up the documentation.
 ### Andy
 
 Andy will be helping Watson finish the final touches to the project in preparation for the presentation.
