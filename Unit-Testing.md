@@ -23,3 +23,13 @@ The code testing tools come in the form of scripts that can be connected to our 
 The Unity object testing tools are similar to the code testing tools in that they are C# scripts, but they are instead attached by the user to the context menu for each game object. For example, if the player object has health that is supposed to decrease when they touch an enemy object, there will be an int value associated with the player called *health*. The tester would then find the unit test that checks int values, attach it to the player object, and add *int health* to the unit testing parameter. The console will then output any error logs based on the user's parameters.
 
 The unit testing is all done on a separate branch for a few reasons: the master branch on our GitHub is intended to be for the final product. Unit tests have no place in our final product, because users will be interacting and using our game from our master branch. Unit tests, while necessary for creating a robust, stable program, add unnecessary bloat to the code and slow down the system. A better solution would be to do our testing on a separate branch, then make modifications to our code in master based on our testing results.
+
+## Implementation
+
+Despite our initial discoveries and plans, we found that there is a wide range of possibilities for testing our project. Using multiple languages (Haskell and C#) and diagrams, we were able to cover a broader range of potential test candidates.
+
+Our tiling algorithm requires dozens of cases to make a consistent, visually appealing terrain for our game. Our visual designer, Colin, created a comprehensive collection of sprites that we were able to use for our game tiles. In order to get the tiles to look consistent, every tile has to analyze the eight tiles that surround it--our algorithm then selects the appropriate sprite to display.
+
+In order to successfully achieve this, our algorithm has to cover a **massive** amount of cases--256 (2^8, since each tile analyzes the eight surrounding spaces and returns a boolean) to be exact. This leaves a ton of potential errors that could result in visual errors in the game's environment.
+
+Watson cleverly tested for the potential errors (white-box) using Haskell. He used list comprehension, and recursively analyzed each case using a set of rules to determine valid/invalid tiling. With less than 15 lines of code, Watson found **10** errors in our tiling algorithm.
