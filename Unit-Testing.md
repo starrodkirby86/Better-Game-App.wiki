@@ -26,10 +26,15 @@ The unit testing is all done on a separate branch for a few reasons: the master 
 
 ## Implementation
 
+### Haskell List Comprehension
+
 Despite our initial discoveries and plans, we found that there is a wide range of possibilities for testing our project. Using multiple languages (Haskell and C#) and diagrams, we were able to cover a broader range of potential test candidates.
 
 Our tiling algorithm requires dozens of cases to make a consistent, visually appealing terrain for our game. Our visual designer, Colin, created a comprehensive collection of sprites that we were able to use for our game tiles. In order to get the tiles to look consistent, every tile has to analyze the eight tiles that surround it--our algorithm then selects the appropriate sprite to display.
 
 In order to successfully achieve this, our algorithm has to cover a **massive** amount of cases--256 (2^8, since each tile analyzes the eight surrounding spaces and returns a boolean) to be exact. This leaves a ton of potential errors that could result in visual errors in the game's environment.
 
-Watson cleverly tested for the potential errors (white-box) using Haskell. He used list comprehension, and recursively analyzed each case using a set of rules to determine valid/invalid tiling. With less than 15 lines of code, Watson found **10** errors in our tiling algorithm.
+Watson cleverly tested for the potential errors (white-box) using **Haskell**. He used list comprehension, and recursively analyzed each case using a set of rules to determine valid/invalid tiling. With less than 15 lines of code, Watson found **10** errors in our tiling algorithm.
+
+### C# Tile Generation Testing
+
