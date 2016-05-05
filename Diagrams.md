@@ -6,4 +6,4 @@
 
 ### [Room Generation Class Diagram](https://drive.google.com/open?id=0B2gsGeX7-qYaWXRJdzBkdlotX3M)
 
-### [Enemy Movement Class Diagram](https://drive.google.com/open?id=0B2gsGeX7-qYackpyYVpFbE0wTjg)
+### [Movement Class Diagram](https://drive.google.com/open?id=0B2gsGeX7-qYaU245bmMzelR3Xzg)
