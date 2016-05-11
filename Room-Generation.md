@@ -33,3 +33,10 @@ When generating a room, there are two types of layering to keep in mind: the bac
 When a level is made, we begin with the generation of the hallway. Based on the current game progression, certain quotas or rules must be met when generating the hallway. Every hallway has a required set of starting rooms that need to be generated -- at minimum, one of those starting rooms must lead to an exit eventually. After that, the amount of treasure, trap, or difficult rooms varies depending on game progression and difficulty factors.
 
 # Creating Rooms
+
+# Flood Fill
+![Cellular Automata Flood Fill](http://puu.sh/oNFnI/a2fd96b010.jpg)
+
+![Pure Random Flood Fill](http://puu.sh/oNFpd/1d50ceab94.jpg)
+
+![The Nazareth ruleset helped figure out errors quickly.](http://puu.sh/oNFwx/ed1eb336bb.jpg)
