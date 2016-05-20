@@ -13,4 +13,6 @@
 
 ### [Movement Class Diagram](https://drive.google.com/open?id=0B2gsGeX7-qYaU245bmMzelR3Xzg)
 
+### [Random Names Class Diagram](https://drive.google.com/open?id=0B2gsGeX7-qYaLTVyQXBOUjl4MU0)
+
 ### [Coordinate Class Diagram](https://drive.google.com/open?id=0B2gsGeX7-qYadVZ6VzRqSURpSTg)
