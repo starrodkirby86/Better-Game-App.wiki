@@ -41,3 +41,12 @@ Watson cleverly tested for the potential errors (white-box) using **Haskell**. H
 Our tile's random generation algorithm does a great job at making varied terrain on each instantiation, but random generation can make it rather tricky to debug any test for any issues in the tile generation. In order to test for visual errors in our tile generation, **we created a hard-coded static ruleset that generates a non-random static terrain on each instantiation.**
 
 Having a static environment for testing allowed us to examine any bugs that we can easily reproduce and identify. If we know the input from our code is always the same, we know that the output (including any errors!) will always be the same. **This testing procedure allows us to accurately identify any errors in our tile sprite generation.** Although the error logs are not verbose, this convenient visualization helped us fix our game's visuals.
+
+### Other Testing Strategies
+Unity's usage of the Inspector allowed easy access and viewing of values at any point in the game instance. This allowed being able to see the following things:
+* If or where a player has spawned
+* If or where an exit has spawned
+* Force-edits of values to try other different test situations (e.g. What happens when I run out of MP? Can I still use my spell?)
+* Debug messages on the console. (This also includes collapse options to see how successive such messages appear)
+
+Overall, Unity was an extremely useful outlet in being able to figure out any errors specifically. This allowed us to diagnose a bug in the system much faster, as long as everything compiled properly.
