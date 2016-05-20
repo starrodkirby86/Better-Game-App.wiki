@@ -1,6 +1,11 @@
 # Use Case Diagrams
 
-### [In-Game Player Use Case Diagram](https://drive.google.com/open?id=0B2gsGeX7-qYaRzlwazczLU1YOXc)
+### [Start/Restart Game Use Case Diagram](https://drive.google.com/open?id=0B2gsGeX7-qYaWjkzdTFUdGFTOTg)
+
+### [Game Play Use Case Diagram](https://drive.google.com/open?id=0B2gsGeX7-qYaM1lsXzdGVVgwdWM)
+
+### [Game Over Victory Use Case Diagram](https://drive.google.com/open?id=0B2gsGeX7-qYaUkp1WUhSaHlUd3c)
+
 
 # Class Diagrams
 
