@@ -3,7 +3,7 @@
 ## Start Screen
 
 * The user shall be able to select **Begin Journey** to launch the game.
-* The user shall be able to type **ALT-F4** to exit the game.
+* The user shall be able to type **ALT-F4** or click the exit button to exit the game.
 
 ## Game Scene
 
@@ -14,7 +14,7 @@
 
 ## Game Over Scene
 
-* The user shall be able to exit the game by typing **ALT-F4**.
+* The user shall be able to type **ALT-F4** or click the exit button to exit the game.
 
 # Program Functional Requirements
 
