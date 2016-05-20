@@ -1,6 +1,6 @@
 ## Preface
 
-Unit testing is an essential part of software development. Ensuring that the final product is stable, reliable, and operates as expected is made possible with unit testing.
+Testing is an essential part of software development. Ensuring that the final product is stable, reliable, and operates as expected is made possible with thorough testing.
 
 ## Unity Testing Resources
 
